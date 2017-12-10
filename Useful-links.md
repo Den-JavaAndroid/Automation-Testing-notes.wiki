@@ -1,0 +1,1 @@
+http://aruld.info/soap-over-resty-client/  Jersey for SOAP
