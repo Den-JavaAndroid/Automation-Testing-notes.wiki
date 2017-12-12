@@ -1,6 +1,6 @@
 ## Generate client java code from WSDL
 _**wsimport –Xnocompile –p pacageName –keep wsdlURL <br>**_
-if error: -B-XautoNameResolution 
+if error: -B-XautoNameResolution –p pacageName - можно не указывать, будет предопределенная в wsdl структура пакетов
 
 ## Autentification in SOAP request.
     import javax.xml.ws.BindingProvider;
