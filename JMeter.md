@@ -8,3 +8,6 @@ Info for JMeter
     SimpleDateFormat df = new SimpleDateFormat("yyyy-MM-dd");  //2017-07-30
     String formattedDate = df.format(date); 
     vars.put("EffectiveDate",formattedDate);
+
+###Useful Jmeter dashboard for Graphana
+https://grafana.com/dashboards/1152
