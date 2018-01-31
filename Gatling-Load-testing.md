@@ -1,0 +1,1 @@
+Запуск сценария с консоли **sbt: gatling:testOnly [_simulationName_]**
