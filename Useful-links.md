@@ -5,3 +5,8 @@
 
 ### Gatling load testing tool
 https://worldline.github.io/gatling-cheatsheet/#simplest-simulation
+
+
+
+### Jenkins
+https://updates.jenkins-ci.org/download/plugins/ плагины для jenkins
