@@ -2,7 +2,8 @@
 
 Передача параметра из консоли в тест https://gatling.io/docs/2.3/cookbook/passing_parameters/
 
-
+## # Список функций
+https://gatling.io/docs/current/cheat-sheet/
 ### check
 При использовании xpath в случае использования префикса необходимо указывать в виде check("xpathexp", List("prefix"->"urlofprefix")
 
