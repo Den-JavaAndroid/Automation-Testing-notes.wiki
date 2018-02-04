@@ -1,3 +1,11 @@
 Запуск сценария с консоли **sbt: gatling:testOnly [_simulationName_]**
 
 Передача параметра из консоли в тест https://gatling.io/docs/2.3/cookbook/passing_parameters/
+
+
+### check
+При использовании xpath в случае использования префикса необходимо указывать в виде check("xpathexp", List("prefix"->"urlofprefix")
+
+### simulation setup (настройка сценария)
+rampUsers(nbUsers) over(duration): Injects a given number of users with a linear ramp over a given duration. - линейный рост нагрузки
+если нужно протестить на определенном числе запросов в сек, нужно использовать **Throttling** - https://gatling.io/docs/2.3/general/simulation_setup/
