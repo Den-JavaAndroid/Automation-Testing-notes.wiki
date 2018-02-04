@@ -7,5 +7,5 @@
 При использовании xpath в случае использования префикса необходимо указывать в виде check("xpathexp", List("prefix"->"urlofprefix")
 
 ### simulation setup (настройка сценария)
-rampUsers(nbUsers) over(duration): Injects a given number of users with a linear ramp over a given duration. - линейный рост нагрузки
+rampUsers(nbUsers) over(duration): Injects a given number of users with a linear ramp over a given duration. - линейный рост нагрузки <br>
 если нужно протестить на определенном числе запросов в сек, нужно использовать **Throttling** - https://gatling.io/docs/2.3/general/simulation_setup/
