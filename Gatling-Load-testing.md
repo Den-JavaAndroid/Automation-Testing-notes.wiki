@@ -9,4 +9,8 @@ https://gatling.io/docs/current/cheat-sheet/
 
 ### simulation setup (настройка сценария)
 rampUsers(nbUsers) over(duration): Injects a given number of users with a linear ramp over a given duration. - линейный рост нагрузки <br>
+`  setUp(`
+    `scn.inject(rampUsers(2000) over(60))   //2000 юзеров за 60 сек`
+      `.protocols(BaseClientAPISimulation.httpProtocol)`
+  `)` <br>
 если нужно протестить на определенном числе запросов в сек, нужно использовать **Throttling** - https://gatling.io/docs/2.3/general/simulation_setup/
