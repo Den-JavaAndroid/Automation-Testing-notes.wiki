@@ -14,3 +14,6 @@ rampUsers(nbUsers) over(duration): Injects a given number of users with a linear
       `.protocols(BaseClientAPISimulation.httpProtocol)`
   `)` <br>
 если нужно протестить на определенном числе запросов в сек, нужно использовать **Throttling** - https://gatling.io/docs/2.3/general/simulation_setup/
+
+
+**Запуск как jar** https://3tty0n.github.io/gatling-thrift/features/execute-as-jar.html
