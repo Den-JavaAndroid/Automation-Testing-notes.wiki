@@ -5,7 +5,10 @@
 ## # Список функций
 https://gatling.io/docs/current/cheat-sheet/
 ### check
-При использовании xpath в случае использования префикса необходимо указывать в виде check("xpathexp", List("prefix"->"urlofprefix")
+При использовании xpath в случае использования префикса необходимо указывать в виде check("xpathexp", List("prefix"->"urlofprefix") <br>
+Отправка запроса при выполнении условия наличия нужного поля
+`    doIf(session => session("example").asOption[String].nonEmpty) {
+      exec(http(requestName)`
 
 ### simulation setup (настройка сценария)
 rampUsers(nbUsers) over(duration): Injects a given number of users with a linear ramp over a given duration. - линейный рост нагрузки <br>
