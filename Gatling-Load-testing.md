@@ -1,3 +1,6 @@
+**Статьи**<br>
+https://habrahabr.ru/company/tinkoff/blog/344818/ - кратко и понятно по основам gatling
+
 Запуск сценария с консоли **sbt: gatling:testOnly [_simulationName_]**
 
 Передача параметра из консоли в тест https://gatling.io/docs/2.3/cookbook/passing_parameters/
