@@ -5,6 +5,9 @@ https://habrahabr.ru/company/tinkoff/blog/344818/ - кратко и понятн
 
 Передача параметра из консоли в тест https://gatling.io/docs/2.3/cookbook/passing_parameters/
 
+Указывание длительности в разных единицах - **seconds, minutes, hours**: нужен import scala.concurrent.duration._
+
+
 ## # Список функций
 https://gatling.io/docs/current/cheat-sheet/
 ### check
