@@ -1,3 +1,5 @@
+Логирование запроса из PreparedStatement https://www.javaworld.com/article/2073957/overpower-the-preparedstatement.html
+
 ## MySql. Код подключения к БД.
     `public DBHelper() {
         try {
