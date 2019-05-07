@@ -1,37 +1,53 @@
 
-# Run test group in Jenkins.
-1. In code:
- - create test group interface. (For example TestForRun in pacage com.test.testgroups)
-
-2. In Maven POM
-In <profiles> add required profile to run the test group
-```
-        <profile>
-            <id>testForRun</id>
+# Генерация wsdl клиента с помощью плагина cxf-codegen-plugin c fluent-api
+`<profile>
+            <id>generate</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
             <build>
                 <plugins>
                     <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-surefire-plugin</artifactId>
-                        <version>2.15</version>
+                        <groupId>org.apache.cxf</groupId>
+                        <artifactId>cxf-codegen-plugin</artifactId>
+                        <version>3.3.0</version>
                         <configuration>
+                            <fork>once</fork>
                             <encoding>UTF-8</encoding>
-                            <argLine>-Dfile.encoding=UTF-8</argLine>
-                            <groups>com.test.testgroups.TestForRun</groups>  // interaface frome step 1.
-                            <redirectTestOutputToFile>false</redirectTestOutputToFile>
-                            <parallel>classes</parallel>
-                            <threadCount>1</threadCount>
-                            <forkCount>1</forkCount>
-                            <reuseForks>false</reuseForks>
+                            <additionalJvmArgs>-Dfile.encoding=utf-8</additionalJvmArgs>
                         </configuration>
+                        <executions>
+                            <execution>
+                                <id>generate-sources</id>
+                                <phase>generate-sources</phase>
+                                <goals>
+                                    <goal>wsdl2java</goal>
+                                </goals>
+                                <configuration>
+                                    <defaultOptions>
+                                        <extraargs>
+                                            <extraarg>-xjc-Xfluent-api</extraarg>
+                                            <extraarg>-verbose</extraarg>
+                                        </extraargs>
+                                    </defaultOptions>
+                                    <sourceRoot>../path</sourceRoot>
+                                    <wsdlOptions>
+                                        <wsdlOption>
+                                            <wsdl>wsdlUrl</wsdl>
+                                        </wsdlOption>
+                                    </wsdlOptions>
+                                </configuration>
+                            </execution>
+                        </executions>
+                        <dependencies>
+                            <dependency>
+                                <groupId>net.java.dev.jaxb2-commons</groupId>
+                                <artifactId>jaxb-fluent-api</artifactId>
+                                <version>2.1.8</version>
+                            </dependency>
+                        </dependencies>
                     </plugin>
                 </plugins>
             </build>
-        </profile>
-```
+        </profile>`
 
-3. In Jenkins on building step use clean surfire with parameters
-```
-clean surefire-report:report -Dstend="$stend" -P"$test" -Dmaven.clean.failOnError=false
-```
-4. In Jenkins on tab General choose Parametrized build. Set name test and variable testForRun.
