@@ -3,3 +3,6 @@
 
 ### Close all unclosed process for chrome webdriver
 taskkill /f /im chromedriver.exe
+
+## Модификация заголовков запроса в браузере
+modheader chrome plugin
